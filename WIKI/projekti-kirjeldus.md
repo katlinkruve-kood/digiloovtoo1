@@ -1,94 +1,60 @@
 # Projekti kirjeldus
 
-Kirjuta siia lühidalt ja arusaadavalt, mis projektiga on tegu.
-
 ## Projekti pealkiri
+Õpilase portfoolio
 
 ## Projekti autorid
-
-- 
-- 
-- 
+- [nimi]
+- [nimi]
+- [nimi]
 
 ## Juhendaja
-
-- 
+- [nimi]
 
 ## Projekti idee
-
-Kirjelda 2–4 lausega, mida te soovite teha.
+8. klassi õpilased loovad digiloovtööna Readymagis portfoolio malli. Malli kasutavad 7.–9. klassi õpilased, et koguda oma praktilisi töid ainevaldkondade kaupa.
 
 ## Probleem või vajadus
-
-Mis on see küsimus, mure või vajadus, millele teie projekt vastab?
+Õpilaste praktilised tööd (katsed, käsitööd, esitlused, võõrkeele projektid) jäävad vihikutesse, telefonidesse ja klassiruumi. Gümnaasiumi astudes pole õpilasel ühte kohta, kus näidata, mida ta on teinud, kuidas töö läks ja mida ta õppis.
 
 ## Eesmärk
-
-Mida te tahate selle projektiga saavutada?
+Õpilasel on üks avalik koht, kus tema praktilised tööd on ainevaldkondade kaupa koos kirjelduse ja refleksiooniga ning millega ta saab tõendada oma pädevust.
 
 ## Sihtrühm
-
-Kellele see projekt on mõeldud?
-
-Näiteks:
-- õpilased
-- õpetajad
-- lapsevanemad
-- noored
-- mingi kindel huvirühm
+- 7.–9. klassi õpilased
+- teisejärgulised kasutajad: aineõpetajad ja gümnaasiumid
 
 ## Projekti tulemus
-
-Mis projekti lõpuks valmib?
-
-Näiteks:
-- veebileht
-- mäng
-- rakendus
-- video
-- digitaalne õppematerjal
-- prototüüp
+- kopeeritav Readymagi portfoolio mall
+- kasutusjuhend 7.–9. klassi õpilasele
 
 ## Projekti peamised osad
-
-Millised on teie projekti kõige olulisemad osad või funktsioonid?
-
-- 
-- 
-- 
+Iga töö kirje koosneb kolmest osast, pildid ja failid on tõendiks.
+- Mida tehti: eesmärk, töö käik, vahendid ja materjalid
+- Kuidas läks: mis õnnestus, mis ebaõnnestus, mida tuli muuta
+- Mida õpiti: aine sisu, oskus, mida teeks järgmisel korral teisiti
 
 ## Töövahendid
-
-Milliseid töövahendeid või keskkondi te kasutate?
-
-- 
-- 
-- 
+- Readymag
+- GitHub
+- Stuudium või eKool (õpetaja tagasiside)
 
 ## Meeskonna rollid
-
-Kes mille eest vastutab?
-
-- 
-- 
-- 
+- Projektijuht: hoiab aega ja tahvlit, kutsub kokku kohtumised
+- Analüütik: uurib kasutajate vajadusi
+- Disainer: kujundab malli
+- Testija: viib läbi kasutajakatse ja kogub tõendid
 
 ## Võimalikud riskid
-
-Mis võib projekti käigus osutuda keeruliseks?
-
-- 
-- 
-- 
+- Readymagi tasuta paketis saab avaldada ühe kuni 10-leheküljelise projekti
+- Readymagi vanusepiirang ja välise konto kasutamise luba vajavad kontrollimist
+- Õpilane ei pruugi osata malli ilma abita kopeerida ja täita
+- Privaatsus: teiste nägusid ja nimesid ei avaldata ilma loata
 
 ## Esimesed sammud
-
-Mis on teie järgmised tegevused?
-
-1. 
-2. 
-3. 
+1. Jagada rollid ja leppida kokku tööreeglid
+2. Koostada intervjuuküsimused
+3. Intervjueerida vähemalt 3 õpilast eri klassidest
 
 ## Märkused
-
-Siia võib lisada muu olulise info projekti kohta.
+Tagasisidet töödele annab aineõpetaja kooli keskkonnas, sest Readymagis õpetaja kommenteerida ei saa.
