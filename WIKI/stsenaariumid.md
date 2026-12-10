@@ -1,36 +1,33 @@
 # Stsenaariumid
 
-Pärast persoonade loomist tehakse kasutamise stsenaariumid.md ehk jutustused või lood, mis kirjeldavad kuidas kasutajad seda toodet või teenust kasutavad. Täpsemalt seda, kuidas kasutaja käitub, mõtleb ja tunneb. Stsenaariumis ei kirjeldata kasutajaliidese üksikasju või kujundust.
-
-**Stsenaarium peaks vastama küsimustele:**
-
-- kes seda toodet või teenust kasutab
-- mida ta teha tahab
-- mis on selle tegevuse sammud
-- mis olukorras kasutaja on
-- miks see on talle oluline
-- milline tulemus peaks sündima
-- mis juhtub lõpuks
+Stsenaarium on lugu sellest, kuidas kasutaja toodet kasutab. See on näidis. Õpilased koostavad 1. sprindis oma stsenaariumi intervjuude põhjal.
 
 ## Stsenaarium 1
 
 ### Pealkiri
-Mari kontrollib oma järgmisi ülesandeid
+Kertu lisab füüsikakatse oma portfooliosse
 
 ### Kes seda teeb?
-Mari, 8. klassi õpilane
+Kertu, 9. klassi õpilane väikeses maakoolis
+
+### Olukord
+Kertu tegi füüsikatunnis katse kaldpinnaga. Õpetaja soovitab lisada katse portfooliosse.
 
 ### Mida ta tahab teha?
-Ta tahab näha, millised ülesanded on tema grupil teha ja mille eest tema vastutab.
+Ta tahab katse oma portfooliosse panna nii, et see näeks korralik välja ja sellest oleks hiljem gümnaasiumile kasu.
 
 ### Kuidas see toimub?
-1. Mari avab projekti repositooriumi.
-2. Ta vaatab juhiseid ja ülesandeid.
-3. Ta leiab enda tööülesande.
-4. Ta saab aru, mida peab järgmisena tegema.
+1. Kertu avab kodus oma Readymagi portfoolio ja läheb lehele "Loodusained".
+2. Ta dubleerib tühja töö kirje ja annab sellele pealkirja.
+3. Ta lisab kolm pilti: katse ülesehitus, mõõtmine, tulemuste tabel.
+4. Ta täidab kolm osa abiküsimuste toel: mida tehti, kuidas läks, mida õpiti.
+5. Ta avaldab muudatused ja saadab lingi füüsikaõpetajale.
+
+### Kuidas lahendus aitab?
+Mall annab valmis paigutuse ja abiküsimused, nii et Kertu ei pea kujundusele mõtlema.
 
 ### Mis on tulemus?
-Mari teab, mis on tema järgmine ülesanne ja saab tööga edasi minna.
+Õpetaja annab tagasisidet Stuudiumis. 9. klassi kevadel saadab Kertu gümnaasiumile portfoolio lingi, kus on töid kaheksast ainevaldkonnast.
 
 ---
 
