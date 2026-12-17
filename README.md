@@ -14,10 +14,10 @@ Digiloovtöö projekt 8. klassile. Teie ülesanne on luua Readymagis portfoolio 
 ## Piirangud
 - Portfoolio mahub 10 lehele (Readymagi tasuta pakett)
 - Teiste inimeste nägusid, nimesid ja töid ei avaldata ilma loata
-- AI kasutamisel järgige Wikis olevaid reegleid
+- AI kasutamisel järgige faili [lisamaterjalid](./WIKI/lisamaterjalid.md) reegleid
 
 ## Hinne
-Projekti lõpus saab iga õpilane hinde informaatikas, eesti keeles ja kunstis. Vaata Wiki lehte "Hindamine ja kaitsmine".
+Projekti lõpus saate igaüks eraldi hinde informaatikas, eesti keeles ja kunstis. Vaadake faili [hindamisjuhend](./%C3%B5petaja%20materjalid/hindamisjuhend.md).
 
 ## Meeskond
 | Nimi | Roll |
@@ -30,7 +30,7 @@ Projekti lõpus saab iga õpilane hinde informaatikas, eesti keeles ja kunstis. 
 Juhendaja: [nimi]
 
 ## Lingid
-- Wiki: õpitulemused, ajakava, sprindijuhendid, hindamine, lisamaterjalid
+- [WIKI-kaust](./WIKI/README.md): projekti kirjeldus, persoonad, stsenaariumid, ajakava, sprindid, õpitulemused, lisamaterjalid
+- [Juhendid](./juhendid/README.md)
 - Kanban-tahvel: [teie rühma tahvli link]
 - Readymagi mall: [link]
-- docs/: intervjuud, persoonad, stsenaarium, lehtede plaan, kasutajakatse, AI logi, refleksioonid
