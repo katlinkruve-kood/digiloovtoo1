@@ -1,6 +1,6 @@
 # Ajakava
 
-Digiloovtöö kestab 8 nädalat: neli kahenädalast sprinti, millest viimane lõpeb kaitsmisega. Nädalate arvu võib kooli tunniplaani järgi muuta.
+Teie digiloovtöö kestab 8 nädalat: neli kahenädalast sprinti, millest viimane lõpeb kaitsmisega. Nädalate arvu võib kooli tunniplaani järgi muuta.
 
 | Etapp | Mida selles etapis tehakse? | Kestvus |
 |---|---|---|
@@ -12,7 +12,7 @@ Digiloovtöö kestab 8 nädalat: neli kahenädalast sprinti, millest viimane lõ
 
 ## Märkused
 
-- Iga sprindi alguses lepib rühm kokku sprindi eesmärgi ja tõstab tahvlil ülesanded veergu In progress.
-- Iga sprindi lõpus on 10-minutiline retrospektiiv: mis aitas edasi, mida muudame.
-- Juhendaja vaatab tahvlit iga sprindi lõpus ja annab tagasisidet.
+- Iga sprindi alguses leppige rühmas kokku sprindi eesmärk ja tõstke tahvlil ülesanded veergu In progress.
+- Iga sprindi lõpus pidage 10-minutiline retrospektiiv: mis aitas edasi, mida muudame.
+- Juhendaja vaatab iga sprindi lõpus teie tahvlit ja annab tagasisidet.
 - Kui plaan töö käigus muutub, uuendage tabelit.
