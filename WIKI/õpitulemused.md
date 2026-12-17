@@ -1,28 +1,29 @@
 # Lõimingu ja õpitulemuste maatriks
 
-Projekt seob informaatika, eesti keele ja kunsti III kooliastme õpitulemused. Informaatika on põhikoolis valikõppeaine ja selle III kooliastme õppeteema "Digiloovtöö" sobib projektiga otse.
+Projekt lõimib informaatikat, eesti keelt ja kunsti III kooliastme RÕK-i õpitulemuste kaudu. Tabelis on ametlikud õpitulemused esitatud RÕK-i sõnastuses; tegevus ja tõendid näitavad, kuidas iga tulemus projektis avaldub. Seos on kõige otsesem informaatika digiloovtöö ja e-portfoolio õpitulemustega.
 
-Allpool on õpitulemuste sisu lühidalt. Täpse sõnastuse leiate riiklikest õppekavadest (lingid all).
-
-| Aine ja õpitulemus (III kooliaste) | Tegevus projektis | Tõend ja hindamine |
+| Aine ja ametlik õpitulemus (III kooliaste) | Kuidas õpilane tulemust projektis rakendab | Tõend projektis |
 |---|---|---|
-| **Informaatika** (RÕK lisa 10, õppeteema "Digiloovtöö"): sõnastab projekti eesmärgid, väljundid, tegevuskava ja ülesanded; loob koostöös prototüübi ja kogub selle kohta tagasisidet; vormistab digiloovtöö ja esitluse, järgides intellektuaalomandi kaitse nõudeid | Koostab Kanban-tahvlil tegevuskava, teeb Readymagis malli, korraldab kasutajakatse ja parandab malli | README ja tahvel, mall, kasutajakatse märkmed, muudatuste põhjendused |
-| **Informaatika** (lisa 10, "Infoühiskonna tehnoloogiad"): kasutab veebipõhist koostöökeskkonda sihipäraselt ja turvaliselt; kujundab ja kaitseb oma digitaalset identiteeti | Töötab GitHubis ja Readymagis, kirjutab portfoolio privaatsusreeglid | Issues ja kommentaarid, privaatsusreeglid kasutusjuhendis |
-| **Eesti keel** (RÕK lisa 1, "Tekstiloome"): kirjutab ja valmistub esinemiseks etappide kaupa; kirjutab eesmärgipäraselt ja olukohaselt; esineb suuliselt ja peab lühikese ettekande | Kirjutab intervjuuküsimused, abiküsimused ja kasutusjuhendi 7. klassi õpilasele; peab kaitsmisel liftikõne | Intervjuuküsimused ja kokkuvõte, kasutusjuhend (mustand ja lõppversioon), kaitsmise esitlus |
-| **Kunst** (RÕK lisa "Kunstiained", sõnastus kontrollida): kavandab visuaalse lahenduse, kasutab kujunduse põhimõtteid ja põhjendab oma loomingulisi valikuid | Koostab meeleoluplaadi, teeb kaks kujundusvarianti ja valib kasutajakatse põhjal ühe | Meeleoluplaat, kaks varianti, kujundusotsuste selgitus |
+| Informaatika – „sõnastab digiloovtöö projekti eesmärgid, väljundid, tegevuskava ja ülesanded". | Sõnastab portfooliomalli kasutaja, probleemi ja eesmärgi; lepib rühmaga kokku väljundi ning jaotab töö sprintideks ja ülesanneteks. | Lähteülesanne, README, sprindi eesmärgid ja GitHubi Issues/Kanban-tahvel. |
+| Informaatika – „loob veebipõhise personaalse õpikeskkonna (nt e-portfoolio) ja reflekteerib selles oma õpikogemust". | Kujundab Readymagis kopeeritava portfooliomalli ning katsetab, kuidas kasutaja kirjeldab tööd ja reflekteerib õppimist. | Readymagi mall; täidetud töö kirjed osadega „Mida tehti", „Kuidas läks" ja „Mida õpiti". |
+| Informaatika – „loob koostöös (ja/või digiloovtöö raames) lihtsama asjade interneti, robootika, turvalisuse või muu infoühiskonna tehnoloogia lahenduse elulises kontekstis (nt mudeli, prototüübi) ja kogub selle kohta tagasisidet". | Loob päris kasutajate vajadusest lähtuva digitaalse prototüübi, testib seda vähemalt kolme õpilasega ja teeb tähelepanekute põhjal parandusi. | Kasutajakatse plaan ja märkmed; testijate tagasiside; parandused koos põhjendustega. |
+| Eesti keel – „kirjutab eesmärgipäraselt ja olukohaselt, vormistab korrektselt eri liike tekste (teabetekstid, sh kindla eesmärgiga ülevaated, kokkuvõtted ja lühiuurimused; meediatekstid, sh uudis, intervjuu; arvamustekstid, sh kirjand, kommentaar, arvamuslugu; avaliku suhtluse tekstid, sh avaldus, seletuskiri)". | Koostab sihtrühmale sobivad intervjuuküsimused, uuringu kokkuvõtte ja kasutusjuhendi; valib sõnastuse 7.–9. klassi õpilast arvestades. | Intervjuuküsimused, vastuste kokkuvõte ja Readymagi kasutusjuhendi mustand ning lõppversioon. |
+| Eesti keel – „esineb suuliselt (tervitab, võtab sõna, koostab ning peab lühikese ettekande ja kõne)". | Tutvustab kaitsmisel projekti probleemi, lahendust, katse tulemusi ja oma panust lühikese ettekande või liftikõnega. | Kuni kolmeminutiline liftikõne, esitlus ja vastused kaitsmisel. |
+| Kunst – „loob omanäolisust taotledes kahe-, kolme- ja neljamõõtmelisi kunstitöid spontaanselt ja põhjalikult uurides ning teadlikult kavandades". | Uurib portfoolio näiteid ja kasutajate vajadusi ning kavandab nende põhjal omanäolise digitaalse visuaalse lahenduse. | Meeleoluplaat, kaks eri kujundusvarianti, valitud Readymagi mall ja valiku põhjendus. |
+| Kunst – „valib loomeprotsessis sihipäraselt materjale ja tehnikavõtteid ning rakendab töövõtteid ja kompositsiooni põhimõtteid". | Valib Readymagi vahendid, pildid, kirjatüübid, värvid ja paigutuse sihtrühma ning sisu järgi; põhjendab visuaalse hierarhia valikuid. | Mall ja kujundusotsuste selgitus; kasutajakatse märkmed selle kohta, kas sisu on loetav ja leitav. |
 
-Allikad:
-- [RÕK lisa 10, valikõppeaine "Informaatika"](https://www.riigiteataja.ee/aktilisa/1250/6202/5011/18m_pohi_lisa10.pdf)
-- [RÕK lisa 1, "Keel ja kirjandus"](https://www.riigiteataja.ee/aktilisa/1250/6202/5011/18m_pohi_lisa1.pdf)
+Allikad: Eesti riiklik õppekava (oppekava.edu.ee), III kooliaste: Informaatika, Eesti keel ja Kunst; üldpädevuste kirjeldused: Põhikooli riiklik õppekava, § 4 (Riigi Teataja). Õpitulemuste sõnastus on ametlik; tegevuse ja tõendite seos projektiga on kavandi koostaja tõlgendus.
 
-**NB!** Kunsti õpitulemuste täpset sõnastust ei õnnestunud kontrollida, see tuleb võtta RÕK lisast "Kunstiained".
+**NB!** Kunsti õpitulemuste sõnastus tuleb kontrollida RÕK-i lisast "Kunstiained".
 
 ## Üldpädevused ja läbivad teemad
 
-- **Digipädevus:** turvaline jagamine, privaatsusotsused (mida avaldan, kelle pilte tohin kasutada). Tõend: malli juhendis on privaatsusreeglid.
-- **Õpipädevus:** kolmeosaline refleksioon toetab oma õppimise teadvustamist. Tõend: pilootkasutajate täidetud töö kirjed.
-- **Ettevõtlikkuspädevus:** 8. klass lahendab päris probleemi päris kasutajatele. Tõend: kasutajakatse ja gümnaasiumi tagasiside.
-- **Läbiv teema "Elukestev õpe ja karjääri planeerimine":** portfoolio toetab gümnaasiumi astumist ja oma oskuste teadvustamist.
+- **Digipädevus:** õpilane loob digisisu, teeb koostööd digikeskkonnas ning arvestab privaatsuse, isikuandmete, digitaalse identiteedi ja autorikaitsega. Tõendid: kopeeritav mall, privaatsusreeglid, piltide allikad ja turvalise jagamise juhis.
+- **Õpipädevus:** õpilane planeerib rühmas õppimist ja tööetappe, kasutab õpitut lahenduse loomisel ning analüüsib, mida õppis ja mida järgmine kord muudaks. Tõendid: sprindiplaan, retrospektiivid ja töö kirjete refleksioonid.
+- **Enesemääratluspädevus:** õpilane mõtestab oma tugevaid külgi, oskusi ja arengukohti ning seab järgmisi eesmärke. Tõendid: portfoolio töö kirjete „Mida õpiti" osa ja individuaalne refleksioon.
+- **Ettevõtlikkuspädevus:** õpilane märkab kasutaja vajadust, algatab rühmas lahenduse, jagab ülesandeid, katsetab ideed ja täiustab seda tagasiside põhjal. Tõendid: kasutajauuring, Kanban-tahvel, prototüüp, katse ja parandused.
+
+**Läbiv teema „Elukestev õpe ja karjääri planeerimine":** portfoolio aitab õpilasel teadvustada ja esitleda oma oskusi ning mõelda edasiõppimisele. Tõend: ainevaldkondade kaupa korrastatud portfoolio ja selle tutvustamine.
 
 ## Kuidas kolm õpetajat hindavad eraldi ühiste tõendite põhjal
 
