@@ -32,5 +32,5 @@ Juhendaja: [nimi]
 ## Lingid
 - [WIKI-kaust](./WIKI/README.md): projekti kirjeldus, persoonad, stsenaariumid, ajakava, sprindid, õpitulemused, lisamaterjalid
 - [Juhendid](./juhendid/README.md)
-- Kanban-tahvel: [teie rühma tahvli link]
-- Readymagi mall: [link]
+- Kanban-tahvel: https://github.com/users/anett1ka/projects/1
+- Readymagi mall: https://readymag.website/u1484363078/6687098/?fbclid=IwY2xjawWQhaRleHRuA2FlbQIxMABwZG9mBWJyaWQRMG42RDZpRGxIVXhYd0hOY0JzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfZN7o6fb47PTCa6eBvfhlakKd_qBzZ4-zCwSbvaKkIDrxq0JVEAxuzHBoBdw_aem_EbSQArHng8zH55FQWV8btg
